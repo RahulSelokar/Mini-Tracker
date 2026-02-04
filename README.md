@@ -1,6 +1,6 @@
 # Mini Tracker Map 
 
-## 🚀 Setup Steps
+## Setup Steps
 
 ### Step 1: Extract and Navigate
 cd mini_tracker_map
@@ -112,7 +112,7 @@ Tradeoff:
 - Future: Use Google Distance Matrix API for road distance
 
 
-## 🎯 Summary
+## Summary
 
 ### All Core Requirements Met:
 - Map with markers
